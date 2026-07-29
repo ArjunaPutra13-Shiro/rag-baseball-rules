@@ -176,7 +176,7 @@ I don't know.
 
 ## License
 
-This project is released under the MIT License.
+This project is released under the Apache License.
 
 ---
 
